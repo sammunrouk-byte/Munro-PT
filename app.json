@@ -1,0 +1,30 @@
+{"expo": {
+  "name": "Munro-PT",
+  "slug": "munro-pt",
+  "version": "1.0.0",
+  "orientation": "portrait",
+  "icon": "./assets/icon.png",
+  "splash": {
+    "image": "./assets/splash.png",
+    "resizeMode": "contain",
+    "backgroundColor": "#ffffff"
+  },
+  "updates": {
+    "fallbackToCacheTimeout": 0
+  },
+  "assetBundlePatterns": [
+    "**/*"
+  ],
+  "platforms": ["ios", "android"],
+  "ios": {
+    "bundleIdentifier": "com.yourname.munropt",
+    "buildNumber": "1.0.0"
+  },
+  "android": {
+    "package": "com.yourname.munropt",
+    "versionCode": 1
+  },
+  "web": {
+    "favicon": "./assets/favicon.png"
+  }
+}}
